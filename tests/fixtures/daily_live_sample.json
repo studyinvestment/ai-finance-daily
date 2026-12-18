@@ -1,0 +1,378 @@
+{
+  "meta": {
+    "date": "2026-11-11",
+    "collected_at": "2026-11-11T14:36:09+08:00",
+    "schema_version": "0.2",
+    "sources": {
+      "index": "tencent_qt",
+      "overseas": "sina_hq",
+      "commodities": "sina_hq",
+      "holdings": "tencent_qt",
+      "watchlist": "tencent_qt（含板块白名单过滤）",
+      "amount": "eastmoney_push2his"
+    },
+    "status": "ok",
+    "snapshot_ts": "2026-11-11T14:36:03+08:00",
+    "snapshot_date": "2026-11-11",
+    "derived": {
+      "index_change_points_ref": "上证 20261111143603 快照，涨跌 20.10 点",
+      "vol_chg_ref": "2026-11-09→2026-11-10 成交额 6825→6740 亿"
+    }
+  },
+  "regime_inputs": {
+    "weight_contrib_points": null,
+    "index_change_points": 20.1,
+    "margin_chg": null,
+    "vol_chg_pct": -1.26
+  },
+  "indices": [
+    {
+      "code": "sh000001",
+      "name": "上证指数",
+      "close": 3683.82,
+      "prev_close": 3663.72,
+      "open": 3655.66,
+      "high": 3689.65,
+      "low": 3650.31,
+      "change": 20.1,
+      "pct": 0.55,
+      "volume_lot": 384131998.0,
+      "amount": 658499200000.0,
+      "snapshot_raw": "20261111143603"
+    },
+    {
+      "code": "sz399001",
+      "name": "深证成指",
+      "close": 11393.44,
+      "prev_close": 11241.54,
+      "open": 11205.35,
+      "high": 11415.97,
+      "low": 11170.35,
+      "change": 151.9,
+      "pct": 1.35,
+      "volume_lot": 506344159.0,
+      "amount": 843735080000.0,
+      "snapshot_raw": "20261111143603"
+    },
+    {
+      "code": "sz399006",
+      "name": "创业板指",
+      "close": 2574.03,
+      "prev_close": 2494.4,
+      "open": 2490.1,
+      "high": 2580.34,
+      "low": 2490.1,
+      "change": 79.63,
+      "pct": 3.19,
+      "volume_lot": 163891628.0,
+      "amount": 429399610000.0,
+      "snapshot_raw": "20261111143603"
+    },
+    {
+      "code": "sh000688",
+      "name": "科创50",
+      "close": 1299.54,
+      "prev_close": 1265.02,
+      "open": 1260.07,
+      "high": 1303.06,
+      "low": 1254.25,
+      "change": 34.52,
+      "pct": 2.73,
+      "volume_lot": 7109920.0,
+      "amount": 68961990000.0,
+      "snapshot_raw": "20261111143603"
+    },
+    {
+      "code": "sh000300",
+      "name": "沪深300",
+      "close": 4080.25,
+      "prev_close": 4059.11,
+      "open": 4049.43,
+      "high": 4085.0,
+      "low": 4035.4,
+      "change": 21.14,
+      "pct": 0.52,
+      "volume_lot": 140836020.0,
+      "amount": 395237040000.0,
+      "snapshot_raw": "20261111143603"
+    },
+    {
+      "code": "sh000905",
+      "name": "中证500",
+      "close": 6714.51,
+      "prev_close": 6645.89,
+      "open": 6623.12,
+      "high": 6731.54,
+      "low": 6608.14,
+      "change": 68.62,
+      "pct": 1.03,
+      "volume_lot": 106387719.0,
+      "amount": 247732390000.0,
+      "snapshot_raw": "20261111143603"
+    },
+    {
+      "code": "sh000852",
+      "name": "中证1000",
+      "close": 6666.69,
+      "prev_close": 6579.36,
+      "open": 6555.14,
+      "high": 6681.87,
+      "low": 6541.34,
+      "change": 87.33,
+      "pct": 1.33,
+      "volume_lot": 181301116.0,
+      "amount": 301984410000.0,
+      "snapshot_raw": "20261111143603"
+    }
+  ],
+  "overseas": [
+    {
+      "name": "道琼斯",
+      "close": 52231.8906,
+      "pct": -0.3,
+      "change": -157.86,
+      "open": 52163.2109,
+      "high": 52316.8906,
+      "low": 51977.0781,
+      "prev_close": 52389.75,
+      "quote_ts": "2026-11-11 06:00:45",
+      "code": "gb_dji"
+    },
+    {
+      "name": "纳斯达克",
+      "close": 25065.8744,
+      "pct": -0.74,
+      "change": -187.2641,
+      "open": 25047.4476,
+      "high": 25286.8265,
+      "low": 24816.1043,
+      "prev_close": 25253.1385,
+      "quote_ts": "2026-11-11 06:30:00",
+      "code": "gb_ixic"
+    },
+    {
+      "name": "标普500指数",
+      "close": 7520.9302,
+      "pct": -0.38,
+      "change": -29.01,
+      "open": 7513.0898,
+      "high": 7543.9199,
+      "low": 7470.4302,
+      "prev_close": 7549.9399,
+      "quote_ts": "2026-11-11 06:00:45",
+      "code": "gb_inx"
+    },
+    {
+      "name": "恒生指数",
+      "close": 24385.92,
+      "pct": -0.7,
+      "change": -171.12,
+      "open": 24354.19,
+      "high": 24430.69,
+      "low": 24291.09,
+      "prev_close": 24557.039,
+      "quote_ts": "2026/11/11 14:36:07",
+      "code": "rt_hkHSI"
+    },
+    {
+      "name": "恒生中国企业指数",
+      "close": 8211.34,
+      "pct": -0.66,
+      "change": -54.47,
+      "open": 8204.21,
+      "high": 8230.1,
+      "low": 8180.54,
+      "prev_close": 8265.81,
+      "quote_ts": "2026/11/11 14:36:06",
+      "code": "rt_hkHSCEI"
+    },
+    {
+      "name": "恒生科技指数",
+      "close": 4041.43,
+      "pct": -1.05,
+      "change": -43.02,
+      "open": 4045.3,
+      "high": 4057.47,
+      "low": 4022.26,
+      "prev_close": 4084.45,
+      "quote_ts": "2026/11/11 14:36:06",
+      "code": "rt_hkHSTECH"
+    },
+    {
+      "name": "富时中国A50期货",
+      "close": 13012.4,
+      "pct": 0.74,
+      "change": 95.4,
+      "open": 12915.0,
+      "high": 13025.0,
+      "low": 12840.0,
+      "prev_close": 12917.0,
+      "quote_ts": "14:36:07",
+      "code": "hf_CHA50CFD"
+    }
+  ],
+  "commodities": [
+    {
+      "name": "纽约原油",
+      "close": 86.677,
+      "pct": 0.74,
+      "change": 0.637,
+      "open": 86.43,
+      "high": 86.81,
+      "low": 86.12,
+      "prev_close": 86.04,
+      "quote_ts": "14:36:02",
+      "code": "hf_CL"
+    },
+    {
+      "name": "纽约黄金",
+      "close": 4064.408,
+      "pct": 0.85,
+      "change": 34.208,
+      "open": 4043.7,
+      "high": 4073.7,
+      "low": 4034.1,
+      "prev_close": 4030.2,
+      "quote_ts": "14:36:06",
+      "code": "hf_GC"
+    },
+    {
+      "name": "纽约白银",
+      "close": 52.964,
+      "pct": 3.39,
+      "change": 1.739,
+      "open": 51.52,
+      "high": 53.07,
+      "low": 51.42,
+      "prev_close": 51.225,
+      "quote_ts": "14:36:02",
+      "code": "hf_SI"
+    }
+  ],
+  "sectors": {
+    "hy": [],
+    "gn": []
+  },
+  "breadth": {},
+  "holdings": [
+    {
+      "code": "600000",
+      "name": "示例A",
+      "close": 10.22,
+      "prev_close": 10.2,
+      "open": 10.22,
+      "high": 10.31,
+      "low": 10.16,
+      "change": 0.02,
+      "pct": 0.2,
+      "volume_lot": 406736.0,
+      "amount": 416690000.0,
+      "snapshot_raw": "20261111143604",
+      "cost": 11.0,
+      "pl_pct": -7.09,
+      "shares": null,
+      "note": null,
+      "ma5": 10.084,
+      "ma10": 10.067,
+      "ma20": 9.884,
+      "ma60": 9.444,
+      "bars": 71,
+      "last_bar": "2026-11-11"
+    }
+  ],
+  "watchlist": [
+    {
+      "code": "600000",
+      "name": "浦发银行",
+      "close": 10.22,
+      "prev_close": 10.2,
+      "open": 10.22,
+      "high": 10.31,
+      "low": 10.16,
+      "change": 0.02,
+      "pct": 0.2,
+      "volume_lot": 406793.0,
+      "amount": 416750000.0,
+      "snapshot_raw": "20261111143607",
+      "board_ok": true
+    },
+    {
+      "code": "600036",
+      "name": "招商银行",
+      "close": 42.72,
+      "prev_close": 43.01,
+      "open": 43.15,
+      "high": 43.23,
+      "low": 42.7,
+      "change": -0.29,
+      "pct": -0.67,
+      "volume_lot": 426864.0,
+      "amount": 1834420000.0,
+      "snapshot_raw": "20261111143606",
+      "board_ok": true
+    },
+    {
+      "code": "601111",
+      "name": "中国国航",
+      "close": 6.27,
+      "prev_close": 6.42,
+      "open": 6.39,
+      "high": 6.39,
+      "low": 6.22,
+      "change": -0.15,
+      "pct": -2.34,
+      "volume_lot": 547101.0,
+      "amount": 344550000.0,
+      "snapshot_raw": "20261111143604",
+      "board_ok": true
+    },
+    {
+      "code": "002472",
+      "name": "双环传动",
+      "close": 44.53,
+      "prev_close": 42.95,
+      "open": 42.96,
+      "high": 45.48,
+      "low": 42.59,
+      "change": 1.58,
+      "pct": 3.68,
+      "volume_lot": 300623.0,
+      "amount": 1323300000.0,
+      "snapshot_raw": "20261111143603",
+      "board_ok": true
+    }
+  ],
+  "news": [],
+  "missing": [
+    {
+      "item": "sectors",
+      "reason": "腾讯 getRank 全量分页（hy 31 + gn 500）。注意 sort_type 只接受 price，须 offset 步进 100 本地排序（L3 未实现）",
+      "fallback": "报告对应节留空并注明"
+    },
+    {
+      "item": "breadth",
+      "reason": "涨跌家数：新浪 hs_a 双向复测 或 东财 clist。两源口径不同（listed≈5574 vs 东财≈5916），不可横比（L4 未实现）",
+      "fallback": "报告对应节留空并注明"
+    },
+    {
+      "item": "news",
+      "reason": "资讯流：东财快讯 / 财联社。需按 impact 分级后只保留高影响项（L4 未实现）",
+      "fallback": "报告对应节留空并注明"
+    },
+    {
+      "item": "holding:110000",
+      "reason": "行情取不到（代码不存在 / 已退市 / 停牌）",
+      "fallback": "该只标『行情缺失』并跳过浮盈亏"
+    },
+    {
+      "item": "regime:weight_contrib_points",
+      "reason": "权重股贡献点数：需前 10 大市值个股当日涨跌 × 权重，属 L5；缺失时 regime 判别会主动降级（L5 未实现）",
+      "fallback": "regime 判别将主动降级为保守口径"
+    },
+    {
+      "item": "regime:margin_chg",
+      "reason": "两融余额变动：东财 datacenter-web 三接口 10 月起空返回，改走沪深交易所官网每日明细（未接）（L5 未实现）",
+      "fallback": "regime 判别将主动降级为保守口径"
+    }
+  ]
+}

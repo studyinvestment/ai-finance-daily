@@ -1,0 +1,33 @@
+# ---- 私有配置：永不入库 ----
+holdings.json
+watchlist.json
+pnl.csv
+*.local.json
+
+# 判据的「运行时计分副本」：每人本地不同，不入库。
+# 分发物是 references/ledger.seed.json（方法论资产，必须入库）。
+# 新机器初始化：cp references/ledger.seed.json ledger.json
+ledger.json
+
+# ---- 采集产物与运行残留 ----
+daily-review/
+.tmpdata/
+# 哨兵实测值累积（P2）：每台机器各自积累，不入库；清掉就退回写死常数
+runtime/
+daily_*.json
+report_*.md
+*.log
+*.bak
+*.bak_*
+*.tmp
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# ---- 编辑器 / 系统 ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

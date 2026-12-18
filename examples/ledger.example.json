@@ -1,0 +1,12 @@
+{
+  "_note": "判据库示例（中性假数据）。真实台账放 ledger.json，已在 .gitignore 中。字段语义见 SKILL.md 5.2：note=结构性说明（永不覆盖），history=逐次计分履历（只追加）。",
+  "version": 2,
+  "scoring_since": "2026-01-01",
+  "criteria": [
+    {"id": "J01", "rule": "示例：5日与20日主力双正的板块在存量市中不具备抗跌属性", "source": "2026-01-01", "hits": 3, "misses": 0, "partials": 0, "status": "active", "note": ""},
+    {"id": "J02", "rule": "示例：外盘暴涨但对应板块仅涨0.5%级别 → 映射通道已钝化", "source": "2026-01-08", "hits": 2, "misses": 0, "partials": 1, "status": "active", "note": "", "history": [{"date": "2026-01-15", "result": "partial", "note": "示例：方向对但幅度不足以量化"}]},
+    {"id": "J03", "rule": "示例：当日主力转净流入≠出货结束，须5日转正才算", "source": "2026-01-12", "hits": 1, "misses": 0, "partials": 0, "status": "active", "note": ""},
+    {"id": "J04", "rule": "示例：有护盘资金时银行是被买的一方而非抽血方（已取代旧的单轨版本）", "source": "2026-01-15", "hits": 0, "misses": 1, "partials": 1, "status": "active", "note": "示例：旧版本失效后的条件化改写"},
+    {"id": "J05", "rule": "示例：连续两次失手的判据——用于演示降级为 watch 后不得参与推演", "source": "2025-12-20", "hits": 1, "misses": 3, "partials": 0, "status": "active", "note": ""}
+  ]
+}
